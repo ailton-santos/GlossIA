@@ -8,14 +8,14 @@
 
 ---
 
-## 🌐 Overview
-**GlossIA** is a high-performance architectural framework designed to solve the "context gap" in industrial and enterprise-level AI systems. Originally developed to handle complex translation audits and technical commentary, this system leverages a robust RAG (Retrieval-Augmented Generation) pipeline to provide accurate, context-aware responses.
+##  Overview
+**GlossIA** is a high-performance architectural framework designed to solve the "context gap" in industrial and enterprise-level AI systems. Originally developed to enable semantic retrieval over large multilingual technical document collections, this system leverages a robust RAG (Retrieval-Augmented Generation) pipeline to provide accurate, context-aware responses.
 
 > **Note:** This repository contains the **Architectural Blueprint and Documentation**. The core source code is proprietary and remains under a private license for enterprise security.
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 The system is built on a modular "Hybrid-Cloud" approach, balancing local privacy (Ollama) with cloud-scale reasoning (AWS Bedrock).
 
